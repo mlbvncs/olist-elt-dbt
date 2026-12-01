@@ -1,1 +1,1 @@
-# olist-elt-dbt
+# Pipeline de ELT e Modelagem Dimensional: Conjunto de dados públicos de comércio eletrônico brasileiro da Olist
