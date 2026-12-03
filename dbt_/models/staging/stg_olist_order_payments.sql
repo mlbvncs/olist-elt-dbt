@@ -1,3 +1,3 @@
 SELECT
     *
-FROM raw.olist.order_payments
+FROM bronze.olist.order_payments

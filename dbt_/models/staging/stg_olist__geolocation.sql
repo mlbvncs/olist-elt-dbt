@@ -1,3 +1,3 @@
 SELECT 
     *
-FROM raw.olist.geolocation
+FROM bronze.olist.geolocation

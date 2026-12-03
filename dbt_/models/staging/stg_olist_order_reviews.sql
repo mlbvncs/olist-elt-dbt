@@ -1,3 +1,3 @@
 SELECT
     *
-FROM raw.olist.order_reviews
+FROM bronze.olist.order_reviews

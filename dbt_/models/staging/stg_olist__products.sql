@@ -1,3 +1,3 @@
 SELECT
     *
-FROM raw.olist.products
+FROM bronze.olist.products
